@@ -1,0 +1,19 @@
+{
+  "name": "chaibackend",
+  "version": "1.0.0",
+  "description": "a basic app to deploy",
+  "keywords": [
+    "node",
+    "chai"
+  ],
+  "license": "ISC",
+  "author": "Surya Pratap Singh",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node Index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
